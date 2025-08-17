@@ -1,4 +1,5 @@
 # Webpage Screenshot MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ananddtyagi/webpage-screenshot-mcp)](https://archestra.ai/mcp-catalog/ananddtyagi__webpage-screenshot-mcp)
 
 An MCP (Model Context Protocol) server that captures screenshots of web pages using Puppeteer. This server allows AI agents to visually verify web applications and see their progress when generating web apps.
 
