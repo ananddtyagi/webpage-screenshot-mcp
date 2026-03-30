@@ -5,6 +5,10 @@ An MCP (Model Context Protocol) server that captures screenshots of web pages us
 ![Screen Recording May 27 2025 (2)](https://github.com/user-attachments/assets/9f186ec4-5a5c-449b-9a30-a5ec0cdba695)
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ananddtyagi-webpage-screenshot-mcp).
+
 ## Features
 
 - **Full page screenshots**: Capture entire web pages or just the viewport
